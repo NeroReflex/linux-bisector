@@ -1,0 +1,22 @@
+# copy to lore-pr.conf (gitignored)
+LORE_PR_REPO=$HOME/Projects/OGC/linux-bisector/linux
+LORE_PR_NEXT_REMOTE=upstream
+LORE_PR_NEXT_BRANCH=master
+LORE_PR_NEXT_LOOKBACK="1 year"
+
+# name|owner/repo — push destinations, one per upstream network
+LORE_PR_FORKS='
+torvalds|Ghoul4500/linux
+# greg|Ghoul4500/linux-greg
+'
+
+# key|owner/repo|remote|base|title prefix|fork  (fork: name, owner/repo, or - for the target itself)
+LORE_PR_TARGETS='
+mine|Ghoul4500/linux|origin|master||-
+# example-greg|SomeOrg/linux|someorg|master|[FROM-ML] |greg
+# example-torvalds|SomeOrg/linux-unstable|someorg-unstable|master||torvalds
+'
+LORE_PR_TARGET=mine
+
+LORE_PR_BRANCH_PREFIX=lore/
+LORE_PR_WORKTREE=$HOME/Projects/OGC/linux-bisector/.lore-pr-wt
